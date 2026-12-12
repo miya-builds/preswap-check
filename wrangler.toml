@@ -1,0 +1,10 @@
+name = "preswap-check"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# The CoinGecko API key is NOT stored here. Set it as a secret:
+#   npx wrangler secret put COINGECKO_API_KEY

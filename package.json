@@ -1,0 +1,1 @@
+{"description":"Paste a Solana token address before you swap — liquidity, pool age, mint/freeze authority, holder concentration and sell pressure in plain words. Powered by CoinGecko.","engines":{"node":">=18"},"name":"preswap-check","private":true,"scripts":{"deploy":"wrangler deploy","dev":"node server.js"},"type":"module","version":"1.0.0"}
